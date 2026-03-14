@@ -1,0 +1,7 @@
+# SearchEasy/.streamlit/config.toml
+[theme]
+primaryColor = "#00d4ff"          # Modern Cyan accent
+backgroundColor = "#0e1117"       # Deep Dark background
+secondaryBackgroundColor = "#161b22" # Slightly lighter for sidebar/widgets
+textColor = "#e6edf3"             # Crisp off-white text
+font = "sans serif"
